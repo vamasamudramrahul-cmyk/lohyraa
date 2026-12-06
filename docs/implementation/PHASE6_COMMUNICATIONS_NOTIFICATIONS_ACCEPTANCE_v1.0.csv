@@ -1,0 +1,25 @@
+ID,Area,Acceptance scenario,Expected result,Verification
+P6-01,Conversation list,Select Provider persona,Only threads associated with that Provider's applications and bookings appear,Automated and browser
+P6-02,Conversation list,Select Hirer persona,Only threads associated with that Hirer's applications and bookings appear,Automated and browser
+P6-03,Conversation list,Select unrelated persona,No unrelated conversation content is exposed,Automated and browser
+P6-04,Conversation list,Open all communications route,Application and booking threads share the same underlying records,Automated and browser
+P6-05,Application route,Open application communications route,Only application-linked threads appear,Browser
+P6-06,Booking route,Open booking communications route,Only booking-linked threads appear,Browser
+P6-07,Provider route,Open Provider conversations route,Active Provider sees the same shared threads as the communications hub,Browser
+P6-08,Hirer route,Open Hirer conversations route,Active Hirer sees the same shared threads as the communications hub,Browser
+P6-09,Message send,Send a text message,Message is added once to shared local state with sender and thread context,Automated and browser
+P6-10,Message order,Send multiple messages,Messages display chronologically and threads sort by latest message,Automated and browser
+P6-11,Read state,Mark one conversation read,Only messages in that thread are marked read for the active persona,Automated and browser
+P6-12,Read state,Switch personas,Read receipts and unread counts remain scoped to the correct persona,Browser
+P6-13,Attachment,Attach supported JPEG PNG WEBP GIF or PDF under 2 MB,Attachment is retained in the selected thread and downloadable locally,Automated and browser
+P6-14,Attachment,Attach unsupported type or file above 2 MB,Visible validation error; message is not sent,Browser
+P6-15,Attachment,Open attachments route,Existing conversation attachments and upload controls are reachable,Browser
+P6-16,Report,Report another participant's message,One local report record is created; duplicate report is blocked,Browser
+P6-17,Admin,Open conversation as Admin,Admin can inspect but cannot send or mark participant messages read,Browser
+P6-18,Notification,Receive message notification,Only intended recipient receives notification with internal conversation destination,Browser
+P6-19,Notification,Open notification destination,Notification is marked read and opens its approved internal destination,Automated and browser
+P6-20,Notification,Mark all read,Only active persona's notifications are marked read,Existing automated and browser
+P6-21,Persistence,Refresh after messages and read-state changes,Shared browser-local state is restored where browser storage is available,Browser
+P6-22,Persistence,Simulate unavailable or full browser storage,Visible persistence warning; no false claim of external delivery,Browser
+P6-23,Controls,Open communication controls route,Rules for participants, attachments, Admin read-only and local reports are explained,Browser
+P6-24,Boundaries,Inspect delivery and report language,No external message delivery, real-time service, external escalation or enforcement is claimed,Manual review

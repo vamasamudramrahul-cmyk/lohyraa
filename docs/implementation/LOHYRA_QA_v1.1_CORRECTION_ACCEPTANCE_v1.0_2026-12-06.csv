@@ -1,0 +1,19 @@
+Finding ID,Area,Implementation status,Verification status,Acceptance criteria
+QA-PERSIST-001,Provider Profile auto-persistence,Source corrected,Browser retest pending,"Edit each field, refresh without Save; values remain"
+QA-HIRER-POST-001,Existing and future requirements Ready to Match,Source corrected,Browser retest pending,Legacy Draft records migrate; new records immediately discoverable
+QA-SCOPE-001,Public Explore Services route,Redirected to root,Browser retest pending,Direct route and all entry points return to root
+QA-PERSONA-001,Provider persona hydration,Source corrected,Browser retest pending,No temporary chooser/unavailable screen after navigation or refresh
+QA-PERSONA-002,Hirer persona hydration,Source corrected,Browser retest pending,No temporary chooser screen after navigation or refresh
+NAV-001,Extra public navigation/routes,Redirected to root,Browser retest pending,Only homepage is public before persona selection
+NAV-002,Provider Explore Marketplace,Removed from Provider navigation,Browser retest pending,No marketplace entry; Provider requirement discovery still works
+NAV-004,Provider detail not found,Owner preview path corrected,Browser retest pending,Provider owner can open own profile regardless of public visibility
+QA-HIRER-FORM-002,Contradictory persona warning,Hydration gate added,Browser retest pending,No persona warning while form is usable/loading
+QA-DIAG-001,Red development Issue indicator,Not diagnosed,Blocked — browser diagnostic details required,Inspect actual issue details; resolve or document tooling-only origin
+ADM-UX-001,Admin layout,Vertical sidebar implemented,Responsive retest pending,Admin layout aligns with Provider/Hirer shell and responsive navigation
+ADM-UX-002,Admin screen IDs,Removed from visible nav/headings,Browser retest pending,No ADM screen IDs visible in Admin UI
+ADM-FUNC-001,Minimal Admin actions,Partially implemented in source,Full action retest pending,Ten approved sections have only scoped actions; restricted sections remain read-only
+QA-HIRER-FORM-001,Requirement creation validation/persistence,Existing validation retained; Ready to Match seed/create behavior applied,Browser retest pending,Valid saves locally as Ready to Match; invalid input blocked
+QA-UX-001,Hirer Bookings visual consistency,Not changed,Design handoff review pending,Confirm approved design before visual changes
+CHG-001,Remove Investors screen,Route redirected; hub and unused components removed,Source reference scan pending,"No investor route entry, navigation, shortcut, content or unused Investor workflow"
+CHG-002,Remove Provider Explore Marketplace,Navigation removed; approved requirements discovery retained,Browser retest pending,No Explore Marketplace label/path; requirements discovery functional
+CHG-003,Global logo name,Shared brand lockup changed to LOHYRA.,Visual retest pending,Every logo reads exactly LOHYRA. at all viewports

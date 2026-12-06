@@ -1,0 +1,50 @@
+﻿route,page_file,component_imports,linked_screen_ids,mapping_basis,source_page_lines,acceptance_status
+/about,src/app/about/page.tsx,@/components/shared/demo-module,PUB-05,exact route reference,2,not yet runtime verified
+/admin,src/app/admin/page.tsx,@/lib/simulation/seed; @/lib/simulation/store; @/components/simulation/shell; @/lib/simulation/types; @/lib/simulation/scope,ADM-02; ADM-03; ADM-04; ADM-05; ADM-06; ADM-07; ADM-08; ADM-09; ADM-10; ADM-11; ADM-12; ADM-13; ADM-14; ADM-15; ADM-16; ADM-17; ADM-18; ADM-19; ADM-20,exact route reference,81,not yet runtime verified
+/bookings/[bookingId],src/app/bookings/[bookingId]/page.tsx,@/components/booking/workspace,BOOK-01; BOOK-02; BOOK-03; BOOK-04; BOOK-05; BOOK-06; BOOK-07; BOOK-08; BOOK-09; BOOK-10; BOOK-11; BOOK-12; BOOK-13,module-level candidate; confirm against handoff,5,not yet runtime verified
+/communications/application,src/app/communications/application/page.tsx,@/components/simulation/conversations,COM-03,exact route reference,5,not yet runtime verified
+/communications/attachments,src/app/communications/attachments/page.tsx,@/components/simulation/conversations,COM-04,exact route reference,5,not yet runtime verified
+/communications/booking,src/app/communications/booking/page.tsx,@/components/simulation/conversations,COM-02,exact route reference,5,not yet runtime verified
+/communications/controls,src/app/communications/controls/page.tsx,@/components/simulation/conversations,COM-05,exact route reference,5,not yet runtime verified
+/communications,src/app/communications/page.tsx,@/components/simulation/conversations,BOOK-12; COM-01; COM-02; COM-03; COM-04; COM-05,exact route reference,1,not yet runtime verified
+/demo,src/app/demo/page.tsx,@/components/demo/demo-entry,PUB-01; PUB-02; PUB-03; PUB-04; PUB-05; PUB-06; PUB-07; PUB-08,module-level candidate; confirm against handoff,9,not yet runtime verified
+/explore,src/app/explore/page.tsx,@/components/marketplace/discovery-page,PUB-02,exact route reference,2,not yet runtime verified
+/help,src/app/help/page.tsx,@/components/shared/demo-module,PUB-08,exact route reference,2,not yet runtime verified
+/hirer/bookings,src/app/hirer/bookings/page.tsx,@/components/booking/workspace,HIR-12,exact route reference,2,not yet runtime verified
+/hirer/compare,src/app/hirer/compare/page.tsx,@/components/hirer/provider-comparison,HIR-04,exact route reference,2,not yet runtime verified
+/hirer/conversations,src/app/hirer/conversations/page.tsx,@/components/simulation/conversations,HIR-10,exact route reference,5,not yet runtime verified
+/hirer/dashboard,src/app/hirer/dashboard/page.tsx,@/components/hirer/dashboard,HD-01,exact route reference,2,not yet runtime verified
+/hirer,src/app/hirer/page.tsx,@/components/demo/role-landing,HIR-03; HIR-04; HIR-06; HIR-07; HIR-08; HIR-10; HIR-12; HIR-14; HIR-16; HD-01; HD-03,exact route reference,1,not yet runtime verified
+/hirer/provider-details,src/app/hirer/provider-details/page.tsx,@/components/hirer/provider-details,HIR-03,exact route reference,2,not yet runtime verified
+/hirer/requirements/[requirementId],src/app/hirer/requirements/[requirementId]/page.tsx,@/components/hirer/requirement-detail,HIR-08,exact route reference,2,not yet runtime verified
+/hirer/requirements/new,src/app/hirer/requirements/new/page.tsx,@/components/hirer/requirement-create,HIR-07,exact route reference,2,not yet runtime verified
+/hirer/requirements,src/app/hirer/requirements/page.tsx,@/components/hirer/requirements,HIR-06; HIR-07; HIR-08; HD-03,exact route reference,2,not yet runtime verified
+/hirer/reschedule,src/app/hirer/reschedule/page.tsx,@/components/booking/workspace,HIR-14,exact route reference,2,not yet runtime verified
+/hirer/reviews,src/app/hirer/reviews/page.tsx,@/components/reviews/review-workspace,HIR-16,exact route reference,2,not yet runtime verified
+/how-it-works,src/app/how-it-works/page.tsx,(local implementation),PUB-06,exact route reference,103,not yet runtime verified
+/investor,src/app/investor/page.tsx,@/lib/simulation/store,INV-01; INV-02; INV-03; INV-04; INV-05; INV-06; INV-07; INV-08; INV-09; INV-10,exact route reference,55,not yet runtime verified
+/notifications,src/app/notifications/page.tsx,@/components/simulation/notifications,COM-01; COM-02; COM-03; COM-04; COM-05,module-level candidate; confirm against handoff,2,not yet runtime verified
+/,src/app/page.tsx,@/components/demo/demo-entry,PUB-01; PUB-02; PUB-03; PUB-04; PUB-05; PUB-06; PUB-07; PUB-08,exact route reference,1,not yet runtime verified
+/provider/applications,src/app/provider/applications/page.tsx,@/components/provider/requests,PRO-19,exact route reference,1,not yet runtime verified
+/provider/bookings,src/app/provider/bookings/page.tsx,@/components/booking/workspace,PRO-21,exact route reference,2,not yet runtime verified
+/provider/conversations,src/app/provider/conversations/page.tsx,@/components/simulation/conversations,PRO-20,exact route reference,5,not yet runtime verified
+/provider/dashboard,src/app/provider/dashboard/page.tsx,@/components/provider/dashboard,PD-01,exact route reference,2,not yet runtime verified
+/provider,src/app/provider/page.tsx,@/components/demo/role-landing,PRO-17; PRO-19; PRO-20; PRO-21; PRO-23; PRO-25; PRO-26; HIR-03; PD-01; PD-04; PD-05; PD-06,exact route reference,1,not yet runtime verified
+/provider/profile,src/app/provider/profile/page.tsx,@/components/provider/profile-management,PD-05; PD-06,exact route reference,2,not yet runtime verified
+/provider/requests,src/app/provider/requests/page.tsx,@/components/provider/requests,PRO-17; PD-04,exact route reference,2,not yet runtime verified
+/provider/reschedule,src/app/provider/reschedule/page.tsx,@/components/booking/workspace,PRO-23,exact route reference,2,not yet runtime verified
+/provider/reviews,src/app/provider/reviews/page.tsx,@/components/reviews/review-workspace,PRO-25,exact route reference,2,not yet runtime verified
+/provider/safety,src/app/provider/safety/page.tsx,@/components/simulation/safety,PRO-26,exact route reference,3,not yet runtime verified
+/providers/[providerId],src/app/providers/[providerId]/page.tsx,@/components/provider/public-profile,PUB-01; PUB-02; PUB-03; PUB-04; PUB-05; PUB-06; PUB-07; PUB-08,module-level candidate; confirm against handoff,2,not yet runtime verified
+/safety/case,src/app/safety/case/page.tsx,@/lib/simulation/store; @/components/simulation/shell,SAFE-07,exact route reference,40,not yet runtime verified
+/safety/checkins,src/app/safety/checkins/page.tsx,@/components/simulation/safety,SAFE-03,exact route reference,1,not yet runtime verified
+/safety/contacts,src/app/safety/contacts/page.tsx,@/components/simulation/safety,SAFE-02,exact route reference,1,not yet runtime verified
+/safety/guidelines,src/app/safety/guidelines/page.tsx,@/components/simulation/safety-information,SAFE-09,exact route reference,5,not yet runtime verified
+/safety/history,src/app/safety/history/page.tsx,@/components/simulation/safety,SAFE-11,exact route reference,1,not yet runtime verified
+/safety/incidents,src/app/safety/incidents/page.tsx,@/components/simulation/safety,SAFE-05,exact route reference,1,not yet runtime verified
+/safety,src/app/safety/page.tsx,@/components/simulation/safety-centre,PUB-07; PRO-26; SAFE-01; SAFE-02; SAFE-03; SAFE-04; SAFE-05; SAFE-06; SAFE-07; SAFE-09; SAFE-10; SAFE-11,exact route reference,5,not yet runtime verified
+/safety/report,src/app/safety/report/page.tsx,@/components/simulation/safety,SAFE-04,exact route reference,1,not yet runtime verified
+/safety/restrictions,src/app/safety/restrictions/page.tsx,@/components/simulation/safety-information,SAFE-10,exact route reference,5,not yet runtime verified
+/safety/sos,src/app/safety/sos/page.tsx,@/components/simulation/safety-information,SAFE-06,exact route reference,5,not yet runtime verified
+/safety-trust,src/app/safety-trust/page.tsx,@/components/shared/demo-module,PUB-07,exact route reference,2,not yet runtime verified
+/workspace,src/app/workspace/page.tsx,@/components/simulation/hub,PD-03; HD-04,exact route reference,2,not yet runtime verified

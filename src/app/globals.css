@@ -1,0 +1,388 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+:root {
+  --lohyra-ink: #20243A;
+  --lohyra-muted: #70758A;
+  --lohyra-brand: #6B4EFF;
+  --lohyra-brand-dark: #5138D8;
+  --lohyra-canvas: #F7F6FC;
+  --lohyra-line: #E9E6F2;
+  --lohyra-peach: #FFF0E8;
+  --lohyra-white: #FFFFFF;
+  --lohyra-shadow: 0 12px 40px rgba(35, 25, 75, 0.08);
+}
+
+html { min-width: 320px; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--lohyra-canvas);
+  color: var(--lohyra-ink);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+
+/* LOHYRA homepage — visual styling ported from the approved standalone preview. */
+.lohyra-home {
+  width: min(1120px, calc(100% - 40px));
+  min-height: calc(100vh - 34px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+.lohyra-header {
+  height: 80px;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.lohyra-header > a { color: var(--lohyra-ink); text-decoration: none; }
+.lohyra-header > a > span:first-child {
+  width: 40px; height: 40px; border-radius: 16px;
+}
+.lohyra-demo-badge {
+  padding: 10px 15px;
+  border-radius: 999px;
+  background: var(--lohyra-white);
+  color: var(--lohyra-brand);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .015em;
+}
+.lohyra-hero {
+  flex: 1 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 48px;
+  padding: 48px 0 56px;
+}
+.lohyra-hero-copy { max-width: 560px; }
+.lohyra-eyebrow {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--lohyra-peach);
+  color: #9A5534;
+  font-size: 13px;
+  font-weight: 700;
+}
+.lohyra-hero h1 {
+  margin: 20px 0 0;
+  color: var(--lohyra-ink);
+  font-size: clamp(44px, 5vw, 62px);
+  line-height: 1.08;
+  letter-spacing: -.055em;
+  font-weight: 900;
+}
+.lohyra-hero h1 span { color: var(--lohyra-brand); }
+.lohyra-hero-description {
+  max-width: 510px;
+  margin: 22px 0 0;
+  color: var(--lohyra-muted);
+  font-size: 18px;
+  line-height: 1.75;
+}
+.lohyra-journey-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 34px;
+}
+.lohyra-journey-card {
+  min-height: 92px;
+  padding: 16px;
+  border: 1px solid var(--lohyra-line);
+  border-radius: 17px;
+  background: var(--lohyra-white);
+}
+.lohyra-journey-card strong {
+  display: block;
+  color: var(--lohyra-brand);
+  font-size: 14px;
+  font-weight: 900;
+}
+.lohyra-journey-card span {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 800;
+}
+.lohyra-fictional-note {
+  margin: 27px 0 0;
+  color: var(--lohyra-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.lohyra-selection-panel {
+  padding: 32px;
+  border: 1px solid var(--lohyra-line);
+  border-radius: 22px;
+  background: var(--lohyra-white);
+  box-shadow: var(--lohyra-shadow);
+}
+.lohyra-panel-kicker {
+  margin: 0;
+  color: var(--lohyra-brand);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .17em;
+}
+.lohyra-selection-panel h2 {
+  margin: 9px 0 0;
+  color: var(--lohyra-ink);
+  font-size: 25px;
+  line-height: 1.25;
+  letter-spacing: -.035em;
+}
+.lohyra-panel-description {
+  margin: 9px 0 0;
+  color: var(--lohyra-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.lohyra-role-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 25px;
+}
+.lohyra-role-option {
+  min-height: 76px;
+  padding: 12px 11px;
+  border: 1px solid var(--lohyra-line);
+  border-radius: 12px;
+  background: var(--lohyra-white);
+  color: var(--lohyra-ink);
+  text-align: left;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+.lohyra-role-option strong, .lohyra-role-option small { display: block; }
+.lohyra-role-option strong {
+  font-size: 13px;
+  text-transform: capitalize;
+}
+.lohyra-role-option small {
+  margin-top: 7px;
+  color: var(--lohyra-muted);
+  font-size: 10px;
+}
+.lohyra-role-option.is-active {
+  border-color: var(--lohyra-brand);
+  background: #F3F0FF;
+}
+.lohyra-persona-label {
+  display: block;
+  margin-top: 25px;
+  color: var(--lohyra-ink);
+  font-size: 13px;
+  font-weight: 800;
+}
+.lohyra-persona-select {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 9px;
+  padding: 0 14px;
+  border: 1px solid var(--lohyra-line);
+  border-radius: 12px;
+  background: var(--lohyra-white);
+  color: var(--lohyra-ink);
+  font-size: 13px;
+}
+.lohyra-primary-button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 20px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--lohyra-brand);
+  color: var(--lohyra-white);
+  font-size: 14px;
+  font-weight: 800;
+  transition: background 140ms ease, opacity 140ms ease;
+}
+.lohyra-primary-button:hover:not(:disabled) { background: var(--lohyra-brand-dark); }
+.lohyra-primary-button:disabled { cursor: not-allowed; opacity: .5; }
+.lohyra-panel-footnote {
+  margin: 14px 0 0;
+  color: var(--lohyra-muted);
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.6;
+}
+.lohyra-footer {
+  flex: 0 0 auto;
+  padding: 24px 0 30px;
+  border-top: 1px solid var(--lohyra-line);
+  color: var(--lohyra-muted);
+  text-align: center;
+}
+.lohyra-footer-brand {
+  color: var(--lohyra-ink);
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: .02em;
+  text-decoration: none;
+}
+.lohyra-footer p {
+  margin: 8px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.lohyra-footer .lohyra-footer-disclaimer { margin-top: 6px; font-size: 10px; }
+
+:focus-visible { outline: 3px solid #B8ACFF; outline-offset: 3px; }
+
+@media (max-width: 820px) {
+  .lohyra-hero {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 38px 0 44px;
+  }
+  .lohyra-hero-copy { max-width: 680px; }
+  .lohyra-selection-panel {
+    width: 100%;
+    max-width: 620px;
+    justify-self: center;
+  }
+}
+@media (max-width: 520px) {
+  .lohyra-home { width: min(100% - 32px, 440px); }
+  .lohyra-header { height: 72px; }
+  .lohyra-header > a > span:first-child {
+    width: 36px; height: 36px; border-radius: 14px;
+  }
+  .lohyra-demo-badge {
+    max-width: 132px;
+    padding: 8px 10px;
+    font-size: 9px;
+    line-height: 1.35;
+    text-align: center;
+  }
+  .lohyra-hero { gap: 30px; padding: 30px 0 36px; }
+  .lohyra-hero h1 { font-size: clamp(39px, 11vw, 48px); }
+  .lohyra-hero-description { margin-top: 17px; font-size: 15px; line-height: 1.7; }
+  .lohyra-journey-points { gap: 8px; margin-top: 26px; }
+  .lohyra-journey-card { min-height: 82px; padding: 12px 10px; }
+  .lohyra-journey-card span { font-size: 12px; }
+  .lohyra-selection-panel { padding: 23px 19px; border-radius: 18px; }
+  .lohyra-selection-panel h2 { font-size: 22px; }
+  .lohyra-role-options { gap: 6px; }
+  .lohyra-role-option { min-height: 70px; padding: 10px 8px; }
+  .lohyra-role-option strong { font-size: 12px; }
+  .lohyra-role-option small { font-size: 9px; }
+}
+
+
+/* Restored shared application utilities from the pre-v1.2 global stylesheet. */
+.shell {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+.panel {
+  background: white;
+  border: 1px solid #E9E6F2;
+  border-radius: 22px;
+  box-shadow: 0 12px 40px rgba(35, 25, 75, .06);
+}
+.btn-primary {
+  background: #6B4EFF;
+  color: white;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-weight: 700;
+  border: 0;
+}
+.btn-primary:hover {
+  background: #5138D8;
+}
+.btn-secondary {
+  background: white;
+  color: #20243A;
+  border: 1px solid #E9E6F2;
+  border-radius: 12px;
+  padding: 11px 16px;
+  font-weight: 600;
+}
+.focus-ring:focus-visible {
+  outline: 3px solid #B8ACFF;
+  outline-offset: 3px;
+}
+
+/* LOHYRA BestJob-inspired visual system — v1.3.0
+   Reference treatment only: teal/forest palette, clean editorial typography,
+   restrained borders, generous whitespace and rounded marketplace surfaces.
+   Application routes, simulation state and business rules remain unchanged. */
+@font-face{font-family:"Reddit Sans";src:url("/fonts/reddit-sans-600.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:"Reddit Sans";src:url("/fonts/reddit-sans-700.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:"Reddit Sans";src:url("/fonts/reddit-sans-800.woff2") format("woff2");font-style:normal;font-weight:800;font-display:swap}
+@font-face{font-family:"Reddit Sans";src:url("/fonts/reddit-sans-900.woff2") format("woff2");font-style:normal;font-weight:900;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("/fonts/hanken-grotesk-400.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("/fonts/hanken-grotesk-500.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("/fonts/hanken-grotesk-700.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
+:root{
+ --lohyra-ink:#192c2e;--lohyra-muted:#607171;--lohyra-brand:#368886;
+ --lohyra-brand-dark:#004643;--lohyra-canvas:#f7f7f7;--lohyra-line:#e6f1f0;
+ --lohyra-peach:#e6f1f0;--lohyra-white:#fff;--lohyra-shadow:0 14px 38px rgba(15,29,31,.07);
+ --lohyra-lime:#c5e99f;--lohyra-deep:#0f1d1f;
+}
+html{background:#f7f7f7;scroll-behavior:smooth}
+body{background:#f7f7f7;color:#192c2e;font-family:"Hanken Grotesk","Reddit Sans",Arial,sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,h5,h6{font-family:"Reddit Sans","Hanken Grotesk",sans-serif;color:#192c2e;letter-spacing:-.035em}
+a{transition:color .16s ease}
+button{transition:background-color .16s ease,border-color .16s ease,transform .16s ease,box-shadow .16s ease}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid rgba(54,136,134,.38);outline-offset:3px}
+/* Shared shell and common component surfaces across all simulated journeys. */
+.shell{width:min(1200px,calc(100% - 40px))}
+.panel{border:1px solid #e6f1f0;border-radius:24px;background:#fff;box-shadow:0 12px 34px rgba(15,29,31,.055)}
+.btn-primary{background:#368886;color:#fff;border-radius:8px;padding:12px 20px;font-weight:800;box-shadow:0 5px 14px rgba(54,136,134,.14)}
+.btn-primary:hover{background:#004643}
+.btn-secondary{background:#fff;color:#192c2e;border:1px solid #dce8e6;border-radius:8px;padding:11px 18px;font-weight:700}
+/* Recolor existing Tailwind utility-driven routes without changing their markup. */
+[class*="bg-[#6B4EFF]"],[class*="bg-[#6b4eff]"],[class*="bg-purple"]{background-color:#368886!important}
+[class*="text-[#6B4EFF]"],[class*="text-[#6b4eff]"],[class*="text-purple"]{color:#368886!important}
+[class*="border-[#6B4EFF]"],[class*="border-[#6b4eff]"]{border-color:#368886!important}
+[class*="bg-[#F7F6FC]"],[class*="bg-[#f7f6fc]"]{background-color:#f7f7f7!important}
+[class*="border-[#E9E6F2]"],[class*="border-[#e9e6f2]"]{border-color:#e6f1f0!important}
+input,select,textarea{border-color:#dce8e6!important;border-radius:10px!important;background-color:#fff;color:#192c2e}
+input:focus,select:focus,textarea:focus{border-color:#368886!important;box-shadow:0 0 0 3px rgba(54,136,134,.10);outline:none}
+/* The app's shared top-level disclaimer becomes the restrained dark-green strip used by the reference. */
+body>div>div:first-child{background:#004643!important;color:#fff}
+/* Home page adopts the reference's airy editorial layout and square-ish CTA language. */
+.lohyra-home{width:min(1200px,calc(100% - 48px))}
+.lohyra-header{height:88px;border-bottom:1px solid #e6f1f0}
+.lohyra-demo-badge{background:#e6f1f0;color:#004643;border-radius:6px;letter-spacing:.06em}
+.lohyra-hero{gap:64px;padding:64px 0 72px}
+.lohyra-eyebrow{background:#e6f1f0;color:#005b57;border-radius:6px;letter-spacing:.01em}
+.lohyra-hero h1{font-family:"Reddit Sans",sans-serif;font-size:clamp(46px,5.2vw,68px);letter-spacing:-.065em;line-height:1.04}
+.lohyra-hero h1 span{color:#368886}
+.lohyra-hero-description{color:#607171;line-height:1.8}
+.lohyra-journey-card{border-radius:10px;border-color:#e6f1f0;box-shadow:0 4px 18px rgba(15,29,31,.025)}
+.lohyra-journey-card strong{color:#368886}
+.lohyra-selection-panel{border-radius:18px;border-color:#e6f1f0;box-shadow:0 18px 48px rgba(15,29,31,.075)}
+.lohyra-panel-kicker{color:#368886}
+.lohyra-role-option{border-radius:9px}
+.lohyra-role-option.is-active{border-color:#368886;background:#e6f1f0}
+.lohyra-primary-button{border-radius:8px;background:#368886}
+.lohyra-primary-button:hover:not(:disabled){background:#004643}
+.lohyra-footer{border-color:#e6f1f0}
+/* Consistent cards and compact labels on dashboard, profile and workflow routes. */
+main article[class*="bg-white"],main aside[class*="bg-white"],main section[class*="bg-white"]{border-color:#e3edeb}
+main [class*="rounded-2xl"][class*="border"]{border-color:#e3edeb}
+main [class*="rounded-xl"][class*="bg-[#192c2e]"],main [class*="rounded-xl"][class*="bg-[#004643]"]{background-color:#004643}
+main [class*="rounded-full"][class*="bg-[#e6f1f0]"]{background-color:#e6f1f0}
+@media(max-width:820px){.lohyra-hero{gap:38px;padding:42px 0 48px}}
+@media(max-width:520px){.lohyra-home{width:calc(100% - 32px)}.lohyra-header{height:74px}.lohyra-hero{padding:34px 0 40px}.lohyra-hero h1{font-size:clamp(40px,11vw,50px)}}

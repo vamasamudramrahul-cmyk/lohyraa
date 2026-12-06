@@ -1,0 +1,29 @@
+ID,Route,Persona,Acceptance scenario,Expected result,Verification type,Status
+SAFE7-001,/safety,Provider,Open Safety Centre,Dashboard shows only active persona's contact check-in and report counts,Manual browser,Pending
+SAFE7-002,/safety,Provider,Open each Safety Centre destination,All nine links resolve to their intended safety routes,Manual browser,Pending
+SAFE7-003,/safety/contacts,Provider,Add a trusted contact with name and relationship,Contact is saved locally and appears only for its owner,Manual browser,Pending
+SAFE7-004,/safety/contacts,Provider,Add a second contact as primary,Only the selected persona's new contact is primary,Manual browser,Pending
+SAFE7-005,/safety/contacts,Provider,Add three contacts then attempt a fourth,Fourth contact is blocked with clear feedback,Manual browser,Pending
+SAFE7-006,/safety/contacts,Provider,Edit an existing owned contact,Same record ID is updated without creating a duplicate,Manual browser,Pending
+SAFE7-007,/safety/contacts,Provider,Remove an owned contact,Only that contact is removed,Manual browser,Pending
+SAFE7-008,/safety/contacts,Hirer,Switch persona after Provider creates contacts,Provider contact details are not visible to Hirer,Manual browser,Pending
+SAFE7-009,/safety/checkins,Hirer,Save a manual check-in note,Note is recorded locally with timestamp and no alert or safety-confirmation claim,Manual browser,Pending
+SAFE7-010,/safety/checkins,Hirer,Open check-in page as another persona,Only that persona's check-in notes are shown,Manual browser,Pending
+SAFE7-011,/safety/report,Provider,Submit a concern with category and optional demo account,Owner-scoped report is created with Open review status,Manual browser,Pending
+SAFE7-012,/safety/incidents,Hirer,Submit an incident description,Owner-scoped incident record is created with Open review status,Manual browser,Pending
+SAFE7-013,/safety/report,Provider,Submit empty or overlong report,Submission is blocked and no record is created,Manual browser,Pending
+SAFE7-014,/safety/case,Provider,Open case tracking,Only booking cases involving active persona and own safety reports appear,Manual browser,Pending
+SAFE7-015,/safety/case,Admin,Open case tracking,Admin sees booking cases and safety reports but not trusted-contact records,Manual browser,Pending
+SAFE7-016,/safety/history,Provider,Open safety history,Only active Provider's records are shown,Manual browser,Pending
+SAFE7-017,/safety/history,Admin,Open safety history,Admin sees report and incident review items only,Manual browser,Pending
+SAFE7-018,/admin,Admin,Record review for a pending safety report,Report changes to Reviewed once and Admin action history records the review,Manual browser,Pending
+SAFE7-018A,/notifications,Admin,Open the notice created by a new report or incident,Safe internal destination opens the Admin-visible safety case queue,Manual browser,Pending
+SAFE7-019,/safety/report,Provider,View a report after Admin review,Owner sees Admin review recorded without allegation-verification or enforcement claim,Manual browser,Pending
+SAFE7-020,/safety/guidelines,Any,Open guidelines and follow links,Informational guidance and links render correctly,Manual browser,Pending
+SAFE7-021,/safety/restrictions,Any,Open restrictions information,Page clearly states no live blocking, restrictions or formal appeals,Manual browser,Pending
+SAFE7-022,/safety/sos,Any,Open emergency assistance information,Page states demo cannot call, notify, track or dispatch; emergency information remains informational,Manual browser,Pending
+SAFE7-023,/safety-trust,Any,Open Safety & Trust overview,Overview matches implemented capabilities and clearly states limitations,Manual browser,Pending
+SAFE7-024,/provider/safety,Provider,Open Provider safety workspace,Provider report form, owned history and safety navigation remain integrated,Manual browser,Pending
+SAFE7-025,All safety routes,Any,Refresh after saving a record with browser storage available,Record persists through existing localStorage simulation state,Manual browser,Pending
+SAFE7-026,All safety routes,Any,Reset simulation,All safety records return to seed state,Manual browser,Pending
+SAFE7-027,All safety routes,Any,Inspect notices and safety actions,No real contact notification, external report delivery, live tracking or emergency dispatch is claimed,Manual browser,Pending

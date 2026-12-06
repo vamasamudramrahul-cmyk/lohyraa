@@ -1,0 +1,2 @@
+import Link from "next/link";
+export function Brand(){return <Link href="/" aria-label="LOHYRA." className="inline-flex items-center gap-2"><span className="grid h-10 w-10 place-items-center rounded-2xl bg-brand text-lg font-black text-white">L</span><b className="text-xl tracking-tight">LOHYRA.</b></Link>}

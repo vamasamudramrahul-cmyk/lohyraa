@@ -1,0 +1,1720 @@
+{
+  "hirers": [
+    {
+      "hirer_id": "HIR-001",
+      "full_name": "Sravani Kolli",
+      "display_name": "Sravani K.",
+      "age_range": "30–35",
+      "profile_headline": "IT professional needing reliable weekday cooking help on an unpredictable hybrid schedule",
+      "about": "Senior software engineer at an IT product company, living in KPHB Colony with her spouse (also working). Hybrid role: two office days and three work-from-home days, but late client calls with overseas teams often run past 9 pm, so evenings are unreliable. Wants a home cook so mornings are covered and meals are not skipped. Comfortable booking through an app and giving feedback in short messages.",
+      "customer_type": "Working professional",
+      "languages": "Telugu, English, Hindi",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Senior Software Engineer | Industry: IT / software product | Employment: salaried, hybrid | Schedule: ~09:30–18:30 nominal, frequent late calls | Household: working couple, 2 adults. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "full_name": "Irfan Siddiqui",
+      "display_name": "Irfan S.",
+      "age_range": "38–43",
+      "profile_headline": "Retail shop owner looking for weekend maths and science support for his Class 8 child",
+      "about": "Owns and runs a mobile accessories and small electronics shop in Balanagar, open every day from about 10:30 am to 9:30 pm. Weekday evenings are the shop's busiest time, so weekend mornings are the only dependable window for family routines. His child is in Class 8 and needs steady help with maths and science. Prefers a tutor who can explain in a mix of Hindi/Urdu and English.",
+      "customer_type": "Parent / Guardian",
+      "languages": "Urdu, Hindi, Telugu, English",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Retail shop owner | Industry: mobile accessories / small electronics retail | Employment: self-employed business owner | Schedule: shop open daily ~10:30–21:30; mornings before opening are free | Household: parent of a school-going child. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "full_name": "Lakshmi Prasanna Gudimetla",
+      "display_name": "Prasanna G.",
+      "age_range": "40–45",
+      "profile_headline": "Secondary school teacher needing blouse stitching and alterations before the wedding season",
+      "about": "Teaches Telugu and social studies at a private school near Nizampet. School runs 8:15 am to 4:30 pm on weekdays and until about 1 pm on Saturdays, so she can visit a tailor only on Saturday afternoons or weekday evenings. Wears sarees daily and needs a regular tailor for fresh blouses and alterations rather than rushed shop orders.",
+      "customer_type": "Working professional",
+      "languages": "Telugu, English",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Secondary school teacher | Industry: education (private school) | Employment: salaried, full-time | Schedule: Mon–Fri 08:15–16:30, Sat until ~13:00 | Household: family household. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "full_name": "Dr. Swathi Chowdary",
+      "display_name": "Dr. Swathi C.",
+      "age_range": "34–39",
+      "profile_headline": "Dentist who prefers at-home grooming appointments because Sundays are her only free time",
+      "about": "Associate dentist at a multi-specialty dental clinic in Kukatpally, seeing patients Monday to Saturday from about 10 am to 7 pm. Sunday is her only fully free day and she would rather not spend it travelling to a salon. Wants a hygienic, punctual provider for a monthly grooming visit, plus a one-time package ahead of a cousin's wedding in January.",
+      "customer_type": "Working professional",
+      "languages": "English, Telugu, Hindi",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Associate Dentist | Industry: healthcare (dental clinic) | Employment: salaried associate | Schedule: Mon–Sat ~10:00–19:00, Sunday off | Household: working professional. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "full_name": "Farheen Sultana",
+      "display_name": "Farheen S.",
+      "age_range": "33–38",
+      "profile_headline": "Boutique owner needing a dependable home-based tailor for peak-season overflow orders",
+      "about": "Runs a small ladies' ethnic-wear boutique in Moosapet (opens around 11 am, closes about 8:30 pm) with two in-house tailors. During wedding and festival months, custom orders exceed what they can finish. Looks for a skilled home-based tailor to take cut pieces in batches for stitching, lining and finishing, with simple pick-up and drop-off arranged before the boutique opens.",
+      "customer_type": "Working professional",
+      "languages": "Urdu, Hindi, Telugu",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Boutique owner | Industry: ladies' ethnic-wear retail and custom stitching | Employment: self-employed business owner | Schedule: boutique ~11:00–20:30; free before opening and some mid-week afternoons | Business use: tailoring support. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "full_name": "Arvind Krishnan",
+      "display_name": "Arvind K.",
+      "age_range": "38–43",
+      "profile_headline": "Working parent seeking an evening tutor for Class 4 homework and foundation skills",
+      "about": "Operations manager at a logistics company; his spouse works full-time at a bank, and the couple usually reaches home by about 6 pm. Their Class 4 child needs a regular evening homework routine and help building basics in English and maths. Prefers recurring weekday sessions with a tutor who shares a short weekly progress note.",
+      "customer_type": "Parent / Guardian",
+      "languages": "English, Telugu, Tamil",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Operations Manager | Industry: logistics / supply chain | Employment: salaried (spouse also salaried) | Schedule: Mon–Fri ~09:00–18:00, home by ~18:00 | Household: working couple with one school-going child. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "full_name": "Harsha Vardhan Gowd",
+      "display_name": "Harsha G.",
+      "age_range": "28–33",
+      "profile_headline": "Startup founder wanting flexible batch meal prep to survive a hectic launch schedule",
+      "about": "Co-founder of an early-stage B2B software startup, working from home and a nearby co-working space in Hydernagar. Days run from about 10 am to well after 10 pm, with investor calls and product launches shifting plans at short notice. Often skips meals and orders takeaway; wants a cook who can batch-prepare healthy food a few times a week on flexible days.",
+      "customer_type": "Individual",
+      "languages": "English, Telugu, Hindi",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Co-founder | Industry: early-stage B2B software startup | Employment: self-employed founder | Schedule: irregular, ~10:00–22:30+, occasional travel | Household: lives with one flatmate. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "full_name": "Nasreen Fatima",
+      "display_name": "Nasreen F.",
+      "age_range": "35–40",
+      "profile_headline": "Freelance interior designer booking grooming and custom kurta stitching around client work",
+      "about": "Self-employed interior designer working from a small home studio in Vivekananda Nagar and visiting client sites on weekdays. Her calendar changes weekly, but she blocks weekends for personal appointments. Wants an at-home hair spa and facial and, separately, a few tailored kurtas for client meetings, preferring providers who confirm timings in advance.",
+      "customer_type": "Working professional",
+      "languages": "Hindi, English, Urdu, Telugu",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Freelance Interior Designer | Industry: design / home interiors | Employment: self-employed professional | Schedule: flexible; weekday client-site visits, weekends mostly free | Household: working professional. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "full_name": "Sai Kiran Yadav",
+      "display_name": "Sai Kiran Y.",
+      "age_range": "40–45",
+      "profile_headline": "Working parent seeking Class 10 board exam tutoring and Sunday batch cooking",
+      "about": "Quality assurance manager at a pharmaceutical manufacturing company, working a general shift with an occasional rotation. His Class 10 child (Telangana SSC, Telugu medium) faces board exams in March–April 2027, so he wants a structured evening tutor right away. Rotating shifts also make weeknight cooking hard, so he wants help with a weekly Sunday cooking session.",
+      "customer_type": "Parent / Guardian",
+      "languages": "Telugu, English",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Quality Assurance Manager | Industry: pharmaceutical manufacturing | Employment: salaried, general shift with occasional rotation | Schedule: ~08:30–17:30 Mon–Fri | Household: parent of a Class 10 student. Fictional demo persona; illustrative only, not verified customer research."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "full_name": "Deepika Agarwal",
+      "display_name": "Deepika A.",
+      "age_range": "29–34",
+      "profile_headline": "Corporate professional arranging outfits and styling for her sister's engagement",
+      "about": "Brand manager at a consumer goods multinational, living in Miyapur and working a hybrid week from about 9:30 am to 6:30 pm. Her sister's engagement is on Sunday 24 January 2027, and she needs three festive outfits stitched and event-day hairstyling at home. Her weekdays are tight, so she prefers a Saturday-morning fitting and a few evening slots.",
+      "customer_type": "Working professional",
+      "languages": "Hindi, English, Telugu",
+      "profile_status": "Draft",
+      "demo_data": true,
+      "internal_notes": "Occupation: Brand Manager | Industry: consumer goods (FMCG) | Employment: salaried, hybrid | Schedule: ~09:30–18:30 Mon–Fri | Household: working professional. Fictional demo persona; illustrative only, not verified customer research."
+    }
+  ],
+  "locations": [
+    {
+      "hirer_id": "HIR-001",
+      "location_id": "HLOC-001",
+      "city": "Hyderabad",
+      "locality": "KPHB Colony",
+      "preferred_service_radius_km": 4,
+      "location_notes": "General residential area of KPHB Colony; services at home only."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "location_id": "HLOC-002",
+      "city": "Hyderabad",
+      "locality": "Balanagar",
+      "preferred_service_radius_km": 3,
+      "location_notes": "General Balanagar area; services at home. Shop location is not the service location."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "location_id": "HLOC-003",
+      "city": "Hyderabad",
+      "locality": "Nizampet",
+      "preferred_service_radius_km": 3,
+      "location_notes": "General Nizampet area; prefers a home-based tailor reachable after school hours."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "location_id": "HLOC-004",
+      "city": "Hyderabad",
+      "locality": "Kukatpally",
+      "preferred_service_radius_km": 5,
+      "location_notes": "General Kukatpally area; services at home on Sundays."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "location_id": "HLOC-005",
+      "city": "Hyderabad",
+      "locality": "Moosapet",
+      "preferred_service_radius_km": 4,
+      "location_notes": "General Moosapet area; pick-up and drop-off near the boutique's neighbourhood."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "location_id": "HLOC-006",
+      "city": "Hyderabad",
+      "locality": "Bachupally",
+      "preferred_service_radius_km": 3,
+      "location_notes": "General Bachupally area; tutoring at home."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "location_id": "HLOC-007",
+      "city": "Hyderabad",
+      "locality": "Hydernagar",
+      "preferred_service_radius_km": 5,
+      "location_notes": "General Hydernagar area; services at home."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "location_id": "HLOC-008",
+      "city": "Hyderabad",
+      "locality": "Vivekananda Nagar",
+      "preferred_service_radius_km": 4,
+      "location_notes": "General Vivekananda Nagar area; services at home or a nearby provider studio."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "location_id": "HLOC-009",
+      "city": "Hyderabad",
+      "locality": "Pragathi Nagar",
+      "preferred_service_radius_km": 4,
+      "location_notes": "General Pragathi Nagar area; services at home."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "location_id": "HLOC-010",
+      "city": "Hyderabad",
+      "locality": "Miyapur",
+      "preferred_service_radius_km": 5,
+      "location_notes": "General Miyapur area; at-home and nearby provider-studio fittings both acceptable."
+    }
+  ],
+  "requirements": [
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "category": "Cooking",
+      "service_name": "Weekday home cooking (breakfast, lunch boxes, dinner prep)",
+      "requirement_title": "Weekday morning cooking help for an IT couple",
+      "description": "Need a home cook on weekday mornings to prepare breakfast, pack two lunch boxes and make a simple dinner base such as dal or a curry for two adults. Late client calls make evenings unpredictable, so early-morning visits work best. Mostly vegetarian home-style Telugu and North Indian meals with less oil.",
+      "customer_type": "Family / Household",
+      "quantity_or_scope": "2 adults; Monday–Friday; about 2 hours per visit; roughly 22 visits per month",
+      "service_mode": "At hirer location",
+      "frequency": "Multiple times per week",
+      "urgency": "Within 1 week",
+      "requirement_status": "Draft",
+      "additional_notes": "Dinner base only; no full dinner service needed."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "category": "Home Tuition",
+      "service_name": "Mathematics and Science tuition (Class 8)",
+      "requirement_title": "Weekend Maths and Science tutor for Class 8",
+      "description": "Class 8 child needs weekend sessions to strengthen maths fundamentals (algebra, mensuration) and science concepts ahead of unit tests. Weekends are the only reliable time as both parents run the shop all week. Looking for a patient tutor who can explain in a mix of Hindi/Urdu and English and set small weekly practice tasks.",
+      "customer_type": "Parent / Guardian",
+      "quantity_or_scope": "1 student, Class 8; 2 sessions per week, 1.5 hours each",
+      "service_mode": "At hirer location",
+      "frequency": "Multiple times per week",
+      "urgency": "Within 1 week",
+      "requirement_status": "Draft",
+      "additional_notes": "Syllabus/board details to be shared with the matched tutor."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "category": "Tailoring",
+      "service_name": "Saree blouse stitching and alterations",
+      "requirement_title": "Blouse stitching and alterations before wedding season",
+      "description": "Need 6 new saree blouses (4 plain cotton for school wear and 2 silk blouses with simple lining and padding) plus alteration of 4 existing blouses. Fabric will be supplied. Prefer measurements and fittings at a home-based tailor near Nizampet, with delivery within about three weeks.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "6 new blouses + 4 alterations; target completion in about 3 weeks",
+      "service_mode": "At provider location",
+      "frequency": "Occasional",
+      "urgency": "Within 1 week",
+      "requirement_status": "Draft",
+      "additional_notes": "May become a regular tailor for future blouse and alteration needs."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-004",
+      "category": "Beauty Services",
+      "service_name": "At-home facial, eyebrow threading and manicure",
+      "requirement_title": "Monthly at-home grooming visit on Sundays",
+      "description": "Looking for a monthly home visit covering a facial, eyebrow threading and a basic manicure. Clinic hours leave only Sunday free, and travelling to a salon uses up that time. Provider should bring her own kit, use sanitised tools and disposable items, and discuss products before starting.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "1 person; 1 visit per month; about 90 minutes per visit",
+      "service_mode": "At hirer location",
+      "frequency": "Monthly",
+      "urgency": "Flexible",
+      "requirement_status": "Draft",
+      "additional_notes": "Hygiene practices are important to the hirer."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-005",
+      "category": "Beauty Services",
+      "service_name": "Pre-wedding grooming package (facial, manicure, pedicure, hair spa)",
+      "requirement_title": "Pre-wedding grooming package for a cousin's wedding",
+      "description": "A cousin's wedding is on Sunday 17 January 2027 (illustrative date). Need one extended home session, ideally on Sunday 10 January 2027, covering a facial, manicure, pedicure and hair spa. Single session of about three hours; provider brings all materials.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "1 person; single session of about 3 hours",
+      "service_mode": "At hirer location",
+      "frequency": "One-time",
+      "urgency": "Specific date",
+      "requirement_status": "Draft",
+      "additional_notes": "Target date Sunday 10 Jan 2027; Sunday 3 Jan 2027 is an acceptable alternative."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "category": "Tailoring",
+      "service_name": "Boutique overflow stitching (stitching, lining, finishing)",
+      "requirement_title": "Occasional stitching support for boutique orders",
+      "description": "During wedding and festival months the boutique gets more custom orders than its in-house tailors can finish. Need a dependable home-based tailor to take cut pieces in batches for kurti and salwar stitching, blouse lining, hemming and finishing. Cut pieces and patterns will be provided; pick-up and drop-off by agreement.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "10–20 pieces per batch; about 2 batches per month in peak season",
+      "service_mode": "At provider location",
+      "frequency": "Occasional",
+      "urgency": "Within 1 week",
+      "requirement_status": "Draft",
+      "additional_notes": "Business requirement; may grow into a regular arrangement if quality and timelines are consistent."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "category": "Home Tuition",
+      "service_name": "Primary homework support and foundation tuition (Class 4)",
+      "requirement_title": "Evening homework and foundation tutor for Class 4",
+      "description": "Both parents work until early evening. Need a patient tutor for a Class 4 child (English medium) to supervise daily homework and build foundations in English reading, basic maths and EVS. A tutor who builds a routine and gives a short weekly progress note would be ideal.",
+      "customer_type": "Parent / Guardian",
+      "quantity_or_scope": "1 student, Class 4; Monday–Thursday, about 1.25 hours per session (~16 sessions per month)",
+      "service_mode": "At hirer location",
+      "frequency": "Multiple times per week",
+      "urgency": "Within 1 week",
+      "requirement_status": "Draft",
+      "additional_notes": "Looking for a long-term arrangement through the school year."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "category": "Cooking",
+      "service_name": "Batch meal preparation (lunch and dinner for several days)",
+      "requirement_title": "Flexible meal-prep cook for a startup founder",
+      "description": "Looking for a cook to visit three times a week and prepare lunch and dinner for the next two days (rice or roti, one curry, dal and a salad or protein dish) packed in containers. Visit days may shift with launch schedules, with a day's notice by call or message. Mostly vegetarian, with eggs or chicken once a week.",
+      "customer_type": "Individual",
+      "quantity_or_scope": "1–2 adults; 3 visits per week; about 2 hours per visit; around 4 meals per visit",
+      "service_mode": "At hirer location",
+      "frequency": "Multiple times per week",
+      "urgency": "Within 1 week",
+      "requirement_status": "Draft",
+      "additional_notes": "Needs willingness to reschedule on one day's notice."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-009",
+      "category": "Beauty Services",
+      "service_name": "At-home hair spa and facial",
+      "requirement_title": "Weekend at-home hair spa and facial",
+      "description": "Prefer a monthly weekend appointment at home for a hair spa and facial. Client site visits fill weekdays, so weekend timing can be planned in advance. Provider brings her own kit and discusses product options for dry, frizz-prone hair before starting.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "1 person; 1 visit per month; about 2 hours",
+      "service_mode": "At hirer location",
+      "frequency": "Monthly",
+      "urgency": "Flexible",
+      "requirement_status": "Draft",
+      "additional_notes": "Originally a fortnightly need; entered as Monthly because the Lists sheet has no fortnightly option."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-010",
+      "category": "Tailoring",
+      "service_name": "Custom cotton kurta and tunic stitching",
+      "requirement_title": "Tailored kurta sets for client meetings",
+      "description": "Need 4 cotton kurta sets or tunics with simple tailored fits (princess cut, side pockets) for client meetings. Fabric and a reference photo will be provided. Prefer one measurement visit and up to two fittings.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "4 garments; 1 measurement visit + up to 2 fittings",
+      "service_mode": "Flexible / agreed",
+      "frequency": "One-time",
+      "urgency": "Flexible",
+      "requirement_status": "Draft",
+      "additional_notes": "Measurement at home or at the provider's studio, as agreed."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "category": "Home Tuition",
+      "service_name": "Class 10 SSC board exam preparation (Maths and Physical Science)",
+      "requirement_title": "Class 10 board exam prep tutor (Maths and Physical Science)",
+      "description": "Class 10 child (Telangana SSC, Telugu medium) needs structured preparation until the March–April 2027 board exams: chapter-wise revision, model papers and timed practice tests. Looking for an experienced Telugu-medium tutor who sets weekly targets and shares progress after each test.",
+      "customer_type": "Parent / Guardian",
+      "quantity_or_scope": "1 student, Class 10; 5 evening sessions + 1 Sunday test session per week until board exams",
+      "service_mode": "At hirer location",
+      "frequency": "Multiple times per week",
+      "urgency": "As soon as possible",
+      "requirement_status": "Draft",
+      "additional_notes": "Duration approx. Dec 2026 to Mar 2027."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-012",
+      "category": "Cooking",
+      "service_name": "Weekly Sunday batch cooking",
+      "requirement_title": "Sunday batch cooking for the week",
+      "description": "Rotating shifts make weeknight cooking hard. Need a cook for a three-hour Sunday session to prepare three curries, dal and a sambar base that can be refrigerated for 3–4 days, for a three-member household. Telugu home-style food with moderate spice.",
+      "customer_type": "Family / Household",
+      "quantity_or_scope": "3-member household; one session of about 3 hours per week",
+      "service_mode": "At hirer location",
+      "frequency": "Weekly",
+      "urgency": "Flexible",
+      "requirement_status": "Draft",
+      "additional_notes": "Session scheduled after the morning tuition block."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-013",
+      "category": "Tailoring",
+      "service_name": "Festive outfit stitching (lehenga blouse and salwar suits)",
+      "requirement_title": "Outfits for a sister's engagement, ready by 12 Jan 2027",
+      "description": "Need 3 festive pieces stitched for a family engagement on Sunday 24 January 2027 (illustrative date): one lehenga blouse with detailing and two salwar suit sets. Fabric and design references will be shared. Needs measurement, one or two trials and final delivery by 12 January 2027.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "3 garments; 1 measurement visit + 1–2 trials",
+      "service_mode": "Flexible / agreed",
+      "frequency": "One-time",
+      "urgency": "Specific date",
+      "requirement_status": "Draft",
+      "additional_notes": "Delivery deadline: 12 Jan 2027."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-014",
+      "category": "Beauty Services",
+      "service_name": "Event-day hairstyling and saree draping",
+      "requirement_title": "Engagement-day hairstyling and saree draping at home",
+      "description": "On engagement day, Sunday 24 January 2027 (illustrative date), need a provider to come home early morning for hairstyling and saree draping for one person. Session of about 90 minutes, finished by 08:30 as the family leaves for the venue.",
+      "customer_type": "Working professional",
+      "quantity_or_scope": "1 person; single session of about 90 minutes",
+      "service_mode": "At hirer location",
+      "frequency": "One-time",
+      "urgency": "Specific date",
+      "requirement_status": "Draft",
+      "additional_notes": "Event date: Sunday 24 Jan 2027."
+    }
+  ],
+  "budgets": [
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "budget_id": "BUD-001",
+      "minimum_amount": 6000,
+      "maximum_amount": 8500,
+      "currency": "INR",
+      "budget_unit": "Per month",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for daily morning cooking for two adults."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "budget_id": "BUD-002",
+      "minimum_amount": 300,
+      "maximum_amount": 400,
+      "currency": "INR",
+      "budget_unit": "Per hour",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for Class 8 home tuition."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "budget_id": "BUD-003",
+      "minimum_amount": 350,
+      "maximum_amount": 700,
+      "currency": "INR",
+      "budget_unit": "Per item",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Range applies to new blouses; alterations assumed lower (about 100–200 per item). Illustrative only."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-004",
+      "budget_id": "BUD-004",
+      "minimum_amount": 1200,
+      "maximum_amount": 2000,
+      "currency": "INR",
+      "budget_unit": "Per visit",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for a 90-minute at-home visit."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-005",
+      "budget_id": "BUD-005",
+      "minimum_amount": 3500,
+      "maximum_amount": 6000,
+      "currency": "INR",
+      "budget_unit": "Total budget",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for a one-time 3-hour package."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "budget_id": "BUD-006",
+      "minimum_amount": 120,
+      "maximum_amount": 300,
+      "currency": "INR",
+      "budget_unit": "Per item",
+      "budget_flexibility": "Flexible",
+      "budget_notes": "Piece-rate for stitching or finishing of provided cut pieces; complex pieces at the higher end. Illustrative only."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "budget_id": "BUD-007",
+      "minimum_amount": 5500,
+      "maximum_amount": 8000,
+      "currency": "INR",
+      "budget_unit": "Per month",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for about 16 sessions per month."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "budget_id": "BUD-008",
+      "minimum_amount": 600,
+      "maximum_amount": 900,
+      "currency": "INR",
+      "budget_unit": "Per visit",
+      "budget_flexibility": "Flexible",
+      "budget_notes": "Illustrative demo budget for a 2-hour batch cooking visit."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-009",
+      "budget_id": "BUD-009",
+      "minimum_amount": 900,
+      "maximum_amount": 1800,
+      "currency": "INR",
+      "budget_unit": "Per service",
+      "budget_flexibility": "Flexible",
+      "budget_notes": "Illustrative demo budget for a hair spa plus facial."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-010",
+      "budget_id": "BUD-010",
+      "minimum_amount": 500,
+      "maximum_amount": 900,
+      "currency": "INR",
+      "budget_unit": "Per item",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for tailored cotton kurta sets; fabric supplied."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "budget_id": "BUD-011",
+      "minimum_amount": 7000,
+      "maximum_amount": 10000,
+      "currency": "INR",
+      "budget_unit": "Per month",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for board exam preparation, about 26 sessions per month."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-012",
+      "budget_id": "BUD-012",
+      "minimum_amount": 700,
+      "maximum_amount": 1100,
+      "currency": "INR",
+      "budget_unit": "Per batch",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for a 3-hour Sunday batch cooking session."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-013",
+      "budget_id": "BUD-013",
+      "minimum_amount": 700,
+      "maximum_amount": 1800,
+      "currency": "INR",
+      "budget_unit": "Per item",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Higher end for the detailed lehenga blouse; fabric supplied. Illustrative only."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-014",
+      "budget_id": "BUD-014",
+      "minimum_amount": 1500,
+      "maximum_amount": 3000,
+      "currency": "INR",
+      "budget_unit": "Per service",
+      "budget_flexibility": "Slightly flexible",
+      "budget_notes": "Illustrative demo budget for a one-time event-day service."
+    }
+  ],
+  "availability": [
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "availability_id": "HAV-001",
+      "day": "Monday",
+      "time_range": "Early Morning",
+      "preferred_start_time": "06:30",
+      "preferred_end_time": "08:30",
+      "flexible": "No",
+      "availability_notes": "Office day; needs the cook done before leaving for work. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "availability_id": "HAV-002",
+      "day": "Tuesday",
+      "time_range": "Early Morning",
+      "preferred_start_time": "06:30",
+      "preferred_end_time": "08:30",
+      "flexible": "Yes",
+      "availability_notes": "Work-from-home day; timing can stretch slightly."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "availability_id": "HAV-003",
+      "day": "Wednesday",
+      "time_range": "Early Morning",
+      "preferred_start_time": "06:30",
+      "preferred_end_time": "08:30",
+      "flexible": "Yes",
+      "availability_notes": "Work-from-home day; timing can stretch slightly."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "availability_id": "HAV-004",
+      "day": "Thursday",
+      "time_range": "Early Morning",
+      "preferred_start_time": "06:30",
+      "preferred_end_time": "08:30",
+      "flexible": "No",
+      "availability_notes": "Office day; needs the cook done before leaving for work."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "availability_id": "HAV-005",
+      "day": "Friday",
+      "time_range": "Early Morning",
+      "preferred_start_time": "06:30",
+      "preferred_end_time": "08:30",
+      "flexible": "Yes",
+      "availability_notes": "Work-from-home day; timing can stretch slightly."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "availability_id": "HAV-006",
+      "day": "Saturday",
+      "time_range": "Morning",
+      "preferred_start_time": "10:00",
+      "preferred_end_time": "11:30",
+      "flexible": "No",
+      "availability_notes": "Fixed weekend slot before the shop gets busy. Advance booking preference: 2–3 days."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "availability_id": "HAV-007",
+      "day": "Sunday",
+      "time_range": "Morning",
+      "preferred_start_time": "10:00",
+      "preferred_end_time": "11:30",
+      "flexible": "Yes",
+      "availability_notes": "Can move to Sunday afternoon if needed."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "availability_id": "HAV-008",
+      "day": "Tuesday",
+      "time_range": "Evening",
+      "preferred_start_time": "17:30",
+      "preferred_end_time": "19:00",
+      "flexible": "Yes",
+      "availability_notes": "Fitting after school hours. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "availability_id": "HAV-009",
+      "day": "Thursday",
+      "time_range": "Evening",
+      "preferred_start_time": "17:30",
+      "preferred_end_time": "19:00",
+      "flexible": "Yes",
+      "availability_notes": "Fitting after school hours."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "availability_id": "HAV-010",
+      "day": "Saturday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "14:00",
+      "preferred_end_time": "16:00",
+      "flexible": "Yes",
+      "availability_notes": "School ends about 1 pm on Saturdays."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-004",
+      "availability_id": "HAV-011",
+      "day": "Sunday",
+      "time_range": "Morning",
+      "preferred_start_time": "10:00",
+      "preferred_end_time": "12:00",
+      "flexible": "Yes",
+      "availability_notes": "Monthly visit. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-004",
+      "availability_id": "HAV-012",
+      "day": "Sunday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "14:00",
+      "preferred_end_time": "16:00",
+      "flexible": "Yes",
+      "availability_notes": "Backup slot if morning is not possible."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-005",
+      "availability_id": "HAV-013",
+      "day": "Sunday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "13:30",
+      "preferred_end_time": "16:30",
+      "flexible": "No",
+      "availability_notes": "Single session, target Sunday 10 Jan 2027 (illustrative); 3 Jan acceptable. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "availability_id": "HAV-014",
+      "day": "Tuesday",
+      "time_range": "Morning",
+      "preferred_start_time": "09:30",
+      "preferred_end_time": "10:30",
+      "flexible": "Yes",
+      "availability_notes": "Before the boutique opens. Advance booking preference: 2–3 days."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "availability_id": "HAV-015",
+      "day": "Wednesday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "14:00",
+      "preferred_end_time": "16:00",
+      "flexible": "Yes",
+      "availability_notes": "Quieter mid-week hours at the boutique."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "availability_id": "HAV-016",
+      "day": "Friday",
+      "time_range": "Morning",
+      "preferred_start_time": "09:30",
+      "preferred_end_time": "10:30",
+      "flexible": "Yes",
+      "availability_notes": "Before the boutique opens."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "availability_id": "HAV-017",
+      "day": "Monday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:15",
+      "preferred_end_time": "19:30",
+      "flexible": "No",
+      "availability_notes": "Parents reach home by about 18:00. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "availability_id": "HAV-018",
+      "day": "Tuesday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:15",
+      "preferred_end_time": "19:30",
+      "flexible": "No",
+      "availability_notes": "Fixed routine slot."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "availability_id": "HAV-019",
+      "day": "Wednesday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:15",
+      "preferred_end_time": "19:30",
+      "flexible": "No",
+      "availability_notes": "Fixed routine slot."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "availability_id": "HAV-020",
+      "day": "Thursday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:15",
+      "preferred_end_time": "19:30",
+      "flexible": "No",
+      "availability_notes": "Fixed routine slot."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "availability_id": "HAV-021",
+      "day": "Monday",
+      "time_range": "Evening",
+      "preferred_start_time": "19:00",
+      "preferred_end_time": "21:00",
+      "flexible": "Yes",
+      "availability_notes": "Visit days may shift with launch schedule. Advance booking preference: 1 day."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "availability_id": "HAV-022",
+      "day": "Wednesday",
+      "time_range": "Evening",
+      "preferred_start_time": "19:00",
+      "preferred_end_time": "21:00",
+      "flexible": "Yes",
+      "availability_notes": "Can swap with Thursday evening on a day's notice."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "availability_id": "HAV-023",
+      "day": "Saturday",
+      "time_range": "Morning",
+      "preferred_start_time": "09:00",
+      "preferred_end_time": "11:00",
+      "flexible": "Yes",
+      "availability_notes": "Weekend batch for Sunday and Monday meals."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-009",
+      "availability_id": "HAV-024",
+      "day": "Saturday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "14:00",
+      "preferred_end_time": "16:00",
+      "flexible": "Yes",
+      "availability_notes": "Weekend slot, planned ahead. Advance booking preference: 2–3 days."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-009",
+      "availability_id": "HAV-025",
+      "day": "Sunday",
+      "time_range": "Morning",
+      "preferred_start_time": "10:00",
+      "preferred_end_time": "12:00",
+      "flexible": "Yes",
+      "availability_notes": "Alternative weekend slot."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-010",
+      "availability_id": "HAV-026",
+      "day": "Wednesday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "14:00",
+      "preferred_end_time": "16:00",
+      "flexible": "Yes",
+      "availability_notes": "Mid-week slot between client visits. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-010",
+      "availability_id": "HAV-027",
+      "day": "Sunday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "15:00",
+      "preferred_end_time": "17:00",
+      "flexible": "Yes",
+      "availability_notes": "Alternative for measurement or a fitting."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "availability_id": "HAV-028",
+      "day": "Monday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:30",
+      "preferred_end_time": "20:00",
+      "flexible": "No",
+      "availability_notes": "Fixed evening slot after school. Advance booking preference: 2–3 days."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "availability_id": "HAV-029",
+      "day": "Tuesday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:30",
+      "preferred_end_time": "20:00",
+      "flexible": "No",
+      "availability_notes": "Fixed evening slot after school."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "availability_id": "HAV-030",
+      "day": "Wednesday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:30",
+      "preferred_end_time": "20:00",
+      "flexible": "No",
+      "availability_notes": "Fixed evening slot after school."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "availability_id": "HAV-031",
+      "day": "Thursday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:30",
+      "preferred_end_time": "20:00",
+      "flexible": "No",
+      "availability_notes": "Fixed evening slot after school."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "availability_id": "HAV-032",
+      "day": "Friday",
+      "time_range": "Evening",
+      "preferred_start_time": "18:30",
+      "preferred_end_time": "20:00",
+      "flexible": "No",
+      "availability_notes": "Fixed evening slot after school."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "availability_id": "HAV-033",
+      "day": "Sunday",
+      "time_range": "Morning",
+      "preferred_start_time": "09:00",
+      "preferred_end_time": "11:00",
+      "flexible": "Yes",
+      "availability_notes": "Weekly timed test or revision session."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-012",
+      "availability_id": "HAV-034",
+      "day": "Sunday",
+      "time_range": "Afternoon",
+      "preferred_start_time": "13:00",
+      "preferred_end_time": "16:00",
+      "flexible": "Yes",
+      "availability_notes": "After the morning tuition block. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-013",
+      "availability_id": "HAV-035",
+      "day": "Saturday",
+      "time_range": "Morning",
+      "preferred_start_time": "11:00",
+      "preferred_end_time": "13:00",
+      "flexible": "Yes",
+      "availability_notes": "Preferred for measurement and trials. Advance booking preference: 1 week."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-013",
+      "availability_id": "HAV-036",
+      "day": "Wednesday",
+      "time_range": "Evening",
+      "preferred_start_time": "19:00",
+      "preferred_end_time": "20:30",
+      "flexible": "Yes",
+      "availability_notes": "Alternative after work for a trial."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-014",
+      "availability_id": "HAV-037",
+      "day": "Sunday",
+      "time_range": "Early Morning",
+      "preferred_start_time": "06:30",
+      "preferred_end_time": "08:00",
+      "flexible": "No",
+      "availability_notes": "Event day Sunday 24 Jan 2027 (illustrative); finish by 08:30. Advance booking preference: 1 week."
+    }
+  ],
+  "preferences": [
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "preference_id": "PREF-001",
+      "preference_type": "Experience",
+      "preference_value": "Experience cooking daily Telugu and North Indian home-style meals and packing lunch boxes",
+      "importance": "Must-have",
+      "notes": "Core need."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "preference_id": "PREF-002",
+      "preference_type": "Punctuality",
+      "preference_value": "Arrival by 06:45 on weekdays",
+      "importance": "Must-have",
+      "notes": "Early start is essential for office days."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "preference_id": "PREF-003",
+      "preference_type": "Language",
+      "preference_value": "Comfortable conversing in Telugu or Hindi",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-001",
+      "requirement_id": "REQ-001",
+      "preference_id": "PREF-004",
+      "preference_type": "Nearby provider",
+      "preference_value": "Within about 3 km of KPHB Colony for reliable early arrival",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "preference_id": "PREF-005",
+      "preference_type": "Experience",
+      "preference_value": "Experience teaching Class 8 maths and science (CBSE or state board)",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "preference_id": "PREF-006",
+      "preference_type": "Language",
+      "preference_value": "Can explain in Hindi or Urdu alongside English",
+      "importance": "Preferred",
+      "notes": "Helps the child follow concepts."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "preference_id": "PREF-007",
+      "preference_type": "Service mode",
+      "preference_value": "Home visits on weekend mornings",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-002",
+      "requirement_id": "REQ-002",
+      "preference_id": "PREF-008",
+      "preference_type": "Nearby provider",
+      "preference_value": "Within Balanagar, Moosapet or Kukatpally to reduce cancellations",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "preference_id": "PREF-009",
+      "preference_type": "Skill",
+      "preference_value": "Neat finishing on lined, padded and silk blouses",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "preference_id": "PREF-010",
+      "preference_type": "Experience",
+      "preference_value": "Prior experience stitching saree blouses and alterations",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "preference_id": "PREF-011",
+      "preference_type": "Communication",
+      "preference_value": "Commits to a delivery date and informs early about delays",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-003",
+      "requirement_id": "REQ-003",
+      "preference_id": "PREF-012",
+      "preference_type": "Nearby provider",
+      "preference_value": "Home-based studio reachable from Nizampet or Pragathi Nagar after school hours",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-004",
+      "preference_id": "PREF-013",
+      "preference_type": "Hygiene",
+      "preference_value": "Brings own kit; sanitised tools and disposable items; discusses products first",
+      "importance": "Must-have",
+      "notes": "Important for the hirer's profession."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-004",
+      "preference_id": "PREF-014",
+      "preference_type": "Experience",
+      "preference_value": "Experience with at-home facial and manicure appointments",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-004",
+      "preference_id": "PREF-015",
+      "preference_type": "Punctuality",
+      "preference_value": "Confirms the visit one day before and arrives on time",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-005",
+      "preference_id": "PREF-016",
+      "preference_type": "Hygiene",
+      "preference_value": "Brings own materials with sanitised tools",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-005",
+      "preference_id": "PREF-017",
+      "preference_type": "Skill",
+      "preference_value": "Experience with event or wedding-season grooming packages",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-004",
+      "requirement_id": "REQ-005",
+      "preference_id": "PREF-018",
+      "preference_type": "Communication",
+      "preference_value": "Agrees the service list and timing a week in advance",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "preference_id": "PREF-019",
+      "preference_type": "Experience",
+      "preference_value": "At least 2 years of ladies' garment stitching, including lining and finishing",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "preference_id": "PREF-020",
+      "preference_type": "Skill",
+      "preference_value": "Works accurately from provided cut pieces and patterns",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "preference_id": "PREF-021",
+      "preference_type": "Nearby provider",
+      "preference_value": "Within about 4 km of Moosapet for quick pick-up and drop-off",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-005",
+      "requirement_id": "REQ-006",
+      "preference_id": "PREF-022",
+      "preference_type": "Language",
+      "preference_value": "Comfortable with Telugu, Hindi or Urdu",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "preference_id": "PREF-023",
+      "preference_type": "Experience",
+      "preference_value": "Experience teaching primary grades (Classes 1–5)",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "preference_id": "PREF-024",
+      "preference_type": "Communication",
+      "preference_value": "Short weekly progress note to parents",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "preference_id": "PREF-025",
+      "preference_type": "Language",
+      "preference_value": "English-medium instruction with Telugu support when needed",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-006",
+      "requirement_id": "REQ-007",
+      "preference_id": "PREF-026",
+      "preference_type": "Nearby provider",
+      "preference_value": "Within Bachupally or Nizampet for reliable evening arrival",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "preference_id": "PREF-027",
+      "preference_type": "Skill",
+      "preference_value": "Batch cooking with safe storage of cooked food",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "preference_id": "PREF-028",
+      "preference_type": "Flexibility",
+      "preference_value": "Willing to reschedule on one day's notice",
+      "importance": "Must-have",
+      "notes": "Founder's schedule changes often."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "preference_id": "PREF-029",
+      "preference_type": "Language",
+      "preference_value": "Telugu, Hindi or English",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-007",
+      "requirement_id": "REQ-008",
+      "preference_id": "PREF-030",
+      "preference_type": "Nearby provider",
+      "preference_value": "Within about 4 km of Hydernagar",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-009",
+      "preference_id": "PREF-031",
+      "preference_type": "Experience",
+      "preference_value": "Experience with hair spa and facial at home",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-009",
+      "preference_id": "PREF-032",
+      "preference_type": "Communication",
+      "preference_value": "Discusses product options before starting",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-009",
+      "preference_id": "PREF-033",
+      "preference_type": "Nearby provider",
+      "preference_value": "Nearby provider preferred for weekend scheduling",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-010",
+      "preference_id": "PREF-034",
+      "preference_type": "Skill",
+      "preference_value": "Pattern fitting for tailored kurta styles",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-010",
+      "preference_id": "PREF-035",
+      "preference_type": "Service mode",
+      "preference_value": "Measurement at home; later fittings at the provider's studio are acceptable",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "requirement_id": "REQ-010",
+      "preference_id": "PREF-036",
+      "preference_type": "Communication",
+      "preference_value": "Shares expected completion date after measurements",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "preference_id": "PREF-037",
+      "preference_type": "Experience",
+      "preference_value": "Experience coaching SSC Class 10 maths and physical science",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "preference_id": "PREF-038",
+      "preference_type": "Language",
+      "preference_value": "Telugu-medium explanations",
+      "importance": "Must-have",
+      "notes": "Child studies in Telugu medium."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "preference_id": "PREF-039",
+      "preference_type": "Skill",
+      "preference_value": "Provides model papers and timed tests with feedback",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-011",
+      "preference_id": "PREF-040",
+      "preference_type": "Nearby provider",
+      "preference_value": "Within Pragathi Nagar or Bachupally for evening reliability",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-012",
+      "preference_id": "PREF-041",
+      "preference_type": "Skill",
+      "preference_value": "Telugu home-style cooking with batch preparation and refrigeration-safe storage",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-012",
+      "preference_id": "PREF-042",
+      "preference_type": "Language",
+      "preference_value": "Telugu",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-009",
+      "requirement_id": "REQ-012",
+      "preference_id": "PREF-043",
+      "preference_type": "Nearby provider",
+      "preference_value": "Within about 4 km of Pragathi Nagar",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-013",
+      "preference_id": "PREF-044",
+      "preference_type": "Skill",
+      "preference_value": "Detailed lehenga blouse work and accurate fittings",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-013",
+      "preference_id": "PREF-045",
+      "preference_type": "Communication",
+      "preference_value": "Confirms trial dates so delivery is ready by 12 Jan 2027",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-013",
+      "preference_id": "PREF-046",
+      "preference_type": "Service mode",
+      "preference_value": "At-home or nearby provider-studio fittings, as agreed",
+      "importance": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-014",
+      "preference_id": "PREF-047",
+      "preference_type": "Experience",
+      "preference_value": "Experience with event hairstyling and saree draping",
+      "importance": "Must-have",
+      "notes": "Portfolio or references welcome."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-014",
+      "preference_id": "PREF-048",
+      "preference_type": "Punctuality",
+      "preference_value": "Arrives 15 minutes early; confirms one day before",
+      "importance": "Must-have",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-010",
+      "requirement_id": "REQ-014",
+      "preference_id": "PREF-049",
+      "preference_type": "Hygiene",
+      "preference_value": "Brings own sanitised tools and kit",
+      "importance": "Preferred",
+      "notes": null
+    }
+  ],
+  "languages": [
+    {
+      "hirer_id": "HIR-001",
+      "language_id": "HLANG-001",
+      "language": "Telugu",
+      "preference_level": "Preferred",
+      "notes": "Primary home language."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "language_id": "HLANG-002",
+      "language": "English",
+      "preference_level": "Acceptable",
+      "notes": "Work language."
+    },
+    {
+      "hirer_id": "HIR-001",
+      "language_id": "HLANG-003",
+      "language": "Hindi",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-002",
+      "language_id": "HLANG-004",
+      "language": "Urdu",
+      "preference_level": "Preferred",
+      "notes": "Hyderabadi Urdu used at home."
+    },
+    {
+      "hirer_id": "HIR-002",
+      "language_id": "HLANG-005",
+      "language": "Hindi",
+      "preference_level": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-002",
+      "language_id": "HLANG-006",
+      "language": "Telugu",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-002",
+      "language_id": "HLANG-007",
+      "language": "English",
+      "preference_level": "Acceptable",
+      "notes": "Useful for school subjects."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "language_id": "HLANG-008",
+      "language": "Telugu",
+      "preference_level": "Preferred",
+      "notes": "Primary language."
+    },
+    {
+      "hirer_id": "HIR-003",
+      "language_id": "HLANG-009",
+      "language": "English",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-004",
+      "language_id": "HLANG-010",
+      "language": "English",
+      "preference_level": "Preferred",
+      "notes": "Work language."
+    },
+    {
+      "hirer_id": "HIR-004",
+      "language_id": "HLANG-011",
+      "language": "Telugu",
+      "preference_level": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-004",
+      "language_id": "HLANG-012",
+      "language": "Hindi",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-005",
+      "language_id": "HLANG-013",
+      "language": "Urdu",
+      "preference_level": "Preferred",
+      "notes": "Hyderabadi Urdu used at the boutique."
+    },
+    {
+      "hirer_id": "HIR-005",
+      "language_id": "HLANG-014",
+      "language": "Hindi",
+      "preference_level": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-005",
+      "language_id": "HLANG-015",
+      "language": "Telugu",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-006",
+      "language_id": "HLANG-016",
+      "language": "English",
+      "preference_level": "Preferred",
+      "notes": "Teaching language for Class 4."
+    },
+    {
+      "hirer_id": "HIR-006",
+      "language_id": "HLANG-017",
+      "language": "Telugu",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-006",
+      "language_id": "HLANG-018",
+      "language": "Tamil",
+      "preference_level": "Acceptable",
+      "notes": "Spoken at home."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "language_id": "HLANG-019",
+      "language": "English",
+      "preference_level": "Preferred",
+      "notes": "Work language."
+    },
+    {
+      "hirer_id": "HIR-007",
+      "language_id": "HLANG-020",
+      "language": "Telugu",
+      "preference_level": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-007",
+      "language_id": "HLANG-021",
+      "language": "Hindi",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "language_id": "HLANG-022",
+      "language": "Hindi",
+      "preference_level": "Preferred",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "language_id": "HLANG-023",
+      "language": "English",
+      "preference_level": "Preferred",
+      "notes": "Client communication."
+    },
+    {
+      "hirer_id": "HIR-008",
+      "language_id": "HLANG-024",
+      "language": "Urdu",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-008",
+      "language_id": "HLANG-025",
+      "language": "Telugu",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-009",
+      "language_id": "HLANG-026",
+      "language": "Telugu",
+      "preference_level": "Preferred",
+      "notes": "Child studies in Telugu medium."
+    },
+    {
+      "hirer_id": "HIR-009",
+      "language_id": "HLANG-027",
+      "language": "English",
+      "preference_level": "Acceptable",
+      "notes": null
+    },
+    {
+      "hirer_id": "HIR-010",
+      "language_id": "HLANG-028",
+      "language": "Hindi",
+      "preference_level": "Preferred",
+      "notes": "Primary language."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "language_id": "HLANG-029",
+      "language": "English",
+      "preference_level": "Preferred",
+      "notes": "Work language."
+    },
+    {
+      "hirer_id": "HIR-010",
+      "language_id": "HLANG-030",
+      "language": "Telugu",
+      "preference_level": "Acceptable",
+      "notes": null
+    }
+  ],
+  "validationLog": [
+    {
+      "issue_id": "HVAL-001",
+      "hirer_id": "ALL",
+      "sheet_name": "Hirer_Master",
+      "field_name": "customer_type",
+      "issue_description": "Lists has no 'business owner' customer type. Shop, boutique and startup owners were mapped to the nearest values (Individual, Working professional, Parent / Guardian).",
+      "severity": "Low",
+      "status": "Under Review",
+      "resolution_notes": "Mapped to closest existing values; confirm whether a business-owner value should be added before schema mapping."
+    },
+    {
+      "issue_id": "HVAL-002",
+      "hirer_id": "ALL",
+      "sheet_name": "Hirer_Master",
+      "field_name": "about / internal_notes",
+      "issue_description": "The workbook has no dedicated columns for occupation, industry, employment arrangement or work schedule. These are captured in 'about' and as structured text in 'internal_notes'.",
+      "severity": "Medium",
+      "status": "Under Review",
+      "resolution_notes": "Decide whether the application schema needs separate professional-background fields."
+    },
+    {
+      "issue_id": "HVAL-003",
+      "hirer_id": "ALL",
+      "sheet_name": "Hirer_Service_Requirements",
+      "field_name": "urgency",
+      "issue_description": "'Specific date' has no date column. Target dates for REQ-005, REQ-013 and REQ-014 are recorded in description and additional_notes (illustrative dates).",
+      "severity": "Low",
+      "status": "Under Review",
+      "resolution_notes": "Consider adding a target_date field to the schema."
+    },
+    {
+      "issue_id": "HVAL-004",
+      "hirer_id": "ALL",
+      "sheet_name": "Hirer_Availability",
+      "field_name": "availability_notes",
+      "issue_description": "No column exists for advance-booking preference. It is recorded in availability_notes using the Lists booking_notice wording.",
+      "severity": "Low",
+      "status": "Under Review",
+      "resolution_notes": "Consider mapping to a dedicated booking_notice field."
+    },
+    {
+      "issue_id": "HVAL-005",
+      "hirer_id": "ALL",
+      "sheet_name": "Hirer_Preferences / Hirer_Languages",
+      "field_name": "importance / preference_level",
+      "issue_description": "These two fields have no dropdowns. Consistent values were used: Must-have or Preferred; Preferred or Acceptable.",
+      "severity": "Low",
+      "status": "Under Review",
+      "resolution_notes": "Consider adding dropdown lists."
+    },
+    {
+      "issue_id": "HVAL-006",
+      "hirer_id": "HIR-008",
+      "sheet_name": "Hirer_Service_Requirements",
+      "field_name": "frequency",
+      "issue_description": "Fortnightly need for REQ-009 cannot be expressed in Lists; entered as Monthly with a note.",
+      "severity": "Low",
+      "status": "Resolved",
+      "resolution_notes": "Noted in additional_notes of REQ-009."
+    },
+    {
+      "issue_id": "HVAL-007",
+      "hirer_id": "ALL",
+      "sheet_name": "Hirer_Master / Hirer_Service_Requirements",
+      "field_name": "profile_status / requirement_status",
+      "issue_description": "All records left as Draft pending human review. Fictional dates, names and budgets are illustrative and not verified.",
+      "severity": "Low",
+      "status": "Open",
+      "resolution_notes": "Set Ready for Demo / Ready to Match after review."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import type { Config } from "tailwindcss"; const config: Config = { content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"], theme: { extend: { colors: { ink:"#20243A", muted:"#70758A", brand:"#6B4EFF", "brand-dark":"#5138D8", canvas:"#F7F6FC", line:"#E9E6F2", peach:"#FFF0E8", mint:"#E8F7F1" }, boxShadow: { soft:"0 12px 40px rgba(35,25,75,.08)" } } }, plugins: [] }; export default config;

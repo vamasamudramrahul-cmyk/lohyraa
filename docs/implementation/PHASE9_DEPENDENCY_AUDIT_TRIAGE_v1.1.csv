@@ -1,0 +1,9 @@
+item_id,dependency_group,severity_or_scope,owner_supplied_finding,remediation_boundary,status
+SEC-001,cross-spawn,Critical,Audit lists three Windows command/argument injection advisories and says npm audit fix is available,Apply compatible non-force update only after backup; rerun tests and build,Pending
+SEC-002,minimatch,Moderate,Audit reports cache-key weighting issue in nested minimatch under @typescript-eslint/typescript-estree,Apply compatible non-force transitive update only after backup; rerun checks,Pending
+SEC-003,@vitest/mocker + vitest,Moderate,Audit reports path traversal/arbitrary file read and mock-registration code injection; force path proposes Vitest 5.1.2,Do not force; evaluate compatible Vitest update separately,Pending
+SEC-004,vite + vite-node + tinypool,Critical/Moderate,Audit reports vulnerable Vite/esbuild and Tinypool prototype-pollution/RCE paths,Review as one test-toolchain dependency tree; no major upgrade without isolated verification,Pending
+SEC-005,esbuild,Moderate,Audit reports development-server cross-origin request/read issue through Vite,Resolve with compatible Vite/toolchain update and verify resolved version,Pending
+SEC-006,postcss + next,High,Audit reports PostCSS XSS/source-map disclosure/path traversal advisories; force path proposes Next.js 16.5.0,Do not force Next major; assess compatible PostCSS resolution and Next.js 15 regression checks,Pending
+SEC-007,zod,High,Audit reports memory exhaustion advisory; force path proposes Zod 4.6.7,Do not migrate major version without schema/resolver/type compatibility review,Pending
+SEC-008,overall audit count,11 total,1 low; 4 moderate; 3 high; 3 critical,Re-run npm audit after reviewed remediation and attach full report,Open

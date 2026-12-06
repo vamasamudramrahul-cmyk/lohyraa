@@ -1,0 +1,15 @@
+check_id,area,scenario,expected_result,status
+P4-01,Dashboard,Select Hirer 01,Dashboard shows only Hirer 01-owned records and counts,Pending user verification
+P4-02,Dashboard,Select Hirer 02,Dashboard shows only Hirer 02-owned records and counts,Pending user verification
+P4-03,Dashboard,Open Hirer dashboard as Provider or Admin,Role-selection state shown instead of Hirer metrics,Pending user verification
+P4-04,Requirement creation,Create structured requirement,All entered service schedule budget language preference and note fields persist in detail,Pending user verification
+P4-05,Requirement validation,Set minimum budget above maximum,Submission blocked and no record created,Pending user verification
+P4-06,Requirement validation,Set end time equal to or before start,Submission blocked and no record created,Pending user verification
+P4-07,Requirement list,Search by title category locality description or ID,Only matching owner-scoped requirements shown,Pending user verification
+P4-08,Requirement list,Use All Open Draft Closed filters,Rows and status counts update correctly,Pending user verification
+P4-09,Draft workflow,Open workbook Draft requirement,It remains Draft and Provider application validation rejects it,Pending user verification
+P4-10,Requirement privacy,Open another Hirer's detail URL as non-owner,Applicant information is not rendered,Pending user verification
+P4-11,Requirement review,Shortlist an eligible application as owner,Application becomes Shortlisted but no booking is created,Pending user verification
+P4-12,Booking handoff,Create separate proposal from shortlisted application,Proposal remains unconfirmed until both participants approve same version,Pending user verification
+P4-13,Dashboard activity,Create requirement and receive application,Recent activity is newest-first,Pending user verification
+P4-14,Notifications,Compare Hirer 01 and Hirer 02 unread notices,Each dashboard counts only its recipient-owned notices,Pending user verification

@@ -1,0 +1,1 @@
+import {RoleLanding} from "@/components/demo/role-landing";export default function HirerPage(){return <RoleLanding role="hirer"/>}

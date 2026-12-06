@@ -1,0 +1,17 @@
+ID,Area,Acceptance scenario,Expected result,Verification type,Status
+P8-01,Admin persona,Open /admin while Provider persona is active,Read-only preview notice appears and review controls are disabled,Browser,Not verified
+P8-02,Admin persona,Select Admin through existing root selector and open /admin,Admin demo controls are enabled without adding authentication,Browser,Not verified
+P8-03,Admin overview,Open ADM-02,Counts derive from current fictional shared records and are labelled non-performance metrics,Browser,Not verified
+P8-04,Message moderation,Open ADM-10 with an open report,Only the exact message linked by that report is shown as evidence,Browser,Not verified
+P8-05,Message privacy,Create or retain an unrelated private message without a report,Unreported private message text is not shown in Admin queue,Browser,Not verified
+P8-06,Message evidence,Inspect reported attachment evidence,Filename/type/size metadata may display; data URL and file contents are not exposed,Browser,Not verified
+P8-07,Message queue,Filter Open / Reviewed / All and search report metadata/message text,Only matching report records appear and sort newest first,Browser,Not verified
+P8-08,Missing evidence,Use a report whose message record is missing,Queue explains evidence is unavailable and does not substitute another message,Browser,Not verified
+P8-09,Message review,Mark an open report reviewed as Admin,Shared report status changes and one Admin action history entry is added,Browser,Not verified
+P8-10,Stale review,Attempt to review an already-reviewed or missing report,No duplicate action/history entry is created,Domain + browser,Not verified
+P8-11,Case review,Change an existing booking-linked case status,Existing shared case changes and Admin history records the action,Browser,Not verified
+P8-12,Safety review,Review an unreviewed safety report,Existing shared safety record receives review status/time and Admin history entry,Browser,Not verified
+P8-13,Investor overview,Open /investor,INV-01 through INV-10 remain present,Browser,Not verified
+P8-14,Investor metrics,Inspect demo snapshot counts,Provider/profile/requirement/application/booking/message/report/safety/review counts are fictional mutable record counts,Browser,Not verified
+P8-15,Investor boundaries,Inspect claims and closing section,No revenue,traction,market sizing,launch date,partnership or unapproved contact destination is claimed,Browser,Not verified
+P8-16,Scope,Inspect Admin restrictions/appeals/roles/settings modules,No invented restriction, appeal, permission matrix or platform configuration workflow appears,Browser,Not verified

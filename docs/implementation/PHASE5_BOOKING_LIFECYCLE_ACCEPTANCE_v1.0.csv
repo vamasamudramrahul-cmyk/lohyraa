@@ -1,0 +1,20 @@
+ID,Area,Scenario,Expected result,Automated coverage,Desktop/browser evidence
+P5-01,Application,Provider submits application,Application remains expression of interest and does not create booking,Existing application-submission and workflow tests,Pending
+P5-02,Shortlisting,Owning Hirer shortlists eligible application,Application becomes Shortlisted; requirement remains Open; no booking is created,application-workflow.test.ts,Pending
+P5-03,Shortlisting,Non-owning Hirer attempts to shortlist,No state change,application-workflow.test.ts,Pending
+P5-04,Booking proposal,Owning Hirer creates proposal from shortlisted application,Separate Requested booking is created with both approvals false,application-booking.test.ts,Pending
+P5-05,Booking proposal,Unshortlisted or duplicate application proposal attempt,No booking is created,application-booking.test.ts,Pending
+P5-06,Approval,First participant approves current proposal,Only that participant approval is recorded; booking remains unconfirmed,booking-transitions.test.ts,Pending
+P5-07,Approval,Second participant approves same proposal version,Booking becomes Confirmed and confirmedProposal matches approved version,booking-transitions.test.ts,Pending
+P5-08,Approval,Stale proposal version or duplicate approval submitted,No state change,booking-transitions.test.ts,Pending
+P5-09,Authorization,Unrelated Provider/Hirer attempts booking action,No state change,booking-transitions.test.ts,Pending
+P5-10,Admin simulation,Admin uses counterpart approval simulation,Booking confirms with explicit facilitated-demo history; no independent-consent claim,booking-transitions.test.ts,Pending
+P5-11,Reschedule,Participant proposes change to confirmed booking,New proposal version created; both approvals reset; prior confirmed proposal retained,booking-transitions.test.ts,Pending
+P5-12,Reschedule,Stale or invalid reschedule proposal submitted,No state change,booking-transitions.test.ts,Pending
+P5-13,Cancellation,Participant cancels with valid reason,Booking becomes Cancelled; repeated/invalid action rejected,booking-transitions.test.ts,Pending
+P5-14,Completion,Provider declares completion after confirmation,Hirer confirmation becomes pending,booking-transitions.test.ts,Pending
+P5-15,Completion,Hirer confirms completion,Booking becomes Completed; unauthorized transition rejected,booking-transitions.test.ts,Pending
+P5-16,Issue escalation,Hirer raises completion issue while awaiting confirmation,One linked local case is created and booking moves to Issue raised,booking-issues.test.ts,Pending
+P5-17,Payment,Participant records Cash/UPI report,Local unverified report only; no payment processing/verification claim,Existing booking workspace; browser check,Pending
+P5-18,Booking detail,Provider opens /bookings/[bookingId] as active Provider,Correct participant workspace/actions are shown rather than forced Hirer role,Manual route acceptance,Pending
+P5-19,Notifications,Booking lifecycle transition succeeds,Other participant receives one local notice and activity event; no event for rejected duplicate action,booking-notifications.test.ts and store integration,Pending
